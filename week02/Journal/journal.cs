@@ -4,49 +4,66 @@ using System.IO;
 
 public class Journal
 {
-    public List<Entry> _entries = new List<Entry>();
+    private List<Entry> _entries;
 
-    public void AddEntry(Entry newEntry)
+    public Journal()
     {
-        _entries.Add(newEntry);
+        _entries = new List<Entry>();
+    }
+
+    public void AddEntry(Entry entry)
+    {
+        _entries.Add(entry);
     }
 
     public void DisplayAll()
     {
+        if (_entries.Count == 0)
+        {
+            Console.WriteLine("Your journal is empty. Write your first entry!");
+            return;
+        }
+
+        Console.WriteLine();
+        Console.WriteLine($"Your journal has {_entries.Count} entr(y/ies).");
+        Console.WriteLine(new string('=', 45));
+
         foreach (Entry entry in _entries)
         {
             entry.Display();
         }
     }
 
-    public void SaveToFile(string file)
+    public void SaveToFile(string filename)
     {
-        using (StreamWriter outputFile = new StreamWriter(file))
+        List<string> lines = new List<string>();
+
+        foreach (Entry entry in _entries)
         {
-            foreach (Entry entry in _entries)
-            {
-                outputFile.WriteLine($"{entry._date}|{entry._promptText}|{entry._entryText}");
-            }
+            lines.Add(entry.ToFileLine());
         }
+
+        File.WriteAllLines(filename, lines);
     }
 
-    public void LoadFromFile(string file)
+    public void LoadFromFile(string filename)
     {
-        string[] lines = File.ReadAllLines(file);
-
-        _entries.Clear();
-
-        foreach (string line in lines)
+        if (!File.Exists(filename))
         {
-            string[] parts = line.Split("|");
-
-            Entry entry = new Entry();
-
-            entry._date = parts[0];
-            entry._promptText = parts[1];
-            entry._entryText = parts[2];
-
-            _entries.Add(entry);
+            throw new FileNotFoundException("The file could not be found.", filename);
         }
+
+        List<Entry> loadedEntries = new List<Entry>();
+
+        foreach (string line in File.ReadAllLines(filename))
+        {
+            if (!string.IsNullOrWhiteSpace(line))
+            {
+                loadedEntries.Add(Entry.FromFileLine(line));
+            }
+        }
+
+        // Replace the current journal with the entries from the selected file.
+        _entries = loadedEntries;
     }
 }
