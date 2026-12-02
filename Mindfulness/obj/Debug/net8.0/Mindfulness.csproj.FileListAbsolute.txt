@@ -1,0 +1,16 @@
+C:\Users\HEAVENLY MAZA\Documents\cse210-hw week05\Mindfulness\bin\Debug\net8.0\Mindfulness.exe
+C:\Users\HEAVENLY MAZA\Documents\cse210-hw week05\Mindfulness\bin\Debug\net8.0\Mindfulness.deps.json
+C:\Users\HEAVENLY MAZA\Documents\cse210-hw week05\Mindfulness\bin\Debug\net8.0\Mindfulness.runtimeconfig.json
+C:\Users\HEAVENLY MAZA\Documents\cse210-hw week05\Mindfulness\bin\Debug\net8.0\Mindfulness.runtimeconfig.dev.json
+C:\Users\HEAVENLY MAZA\Documents\cse210-hw week05\Mindfulness\bin\Debug\net8.0\Mindfulness.dll
+C:\Users\HEAVENLY MAZA\Documents\cse210-hw week05\Mindfulness\bin\Debug\net8.0\Mindfulness.pdb
+C:\Users\HEAVENLY MAZA\Documents\cse210-hw week05\Mindfulness\obj\Debug\net8.0\Mindfulness.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HEAVENLY MAZA\Documents\cse210-hw week05\Mindfulness\obj\Debug\net8.0\Mindfulness.AssemblyInfoInputs.cache
+C:\Users\HEAVENLY MAZA\Documents\cse210-hw week05\Mindfulness\obj\Debug\net8.0\Mindfulness.AssemblyInfo.cs
+C:\Users\HEAVENLY MAZA\Documents\cse210-hw week05\Mindfulness\obj\Debug\net8.0\Mindfulness.csproj.CoreCompileInputs.cache
+C:\Users\HEAVENLY MAZA\Documents\cse210-hw week05\Mindfulness\obj\Debug\net8.0\Mindfulness.dll
+C:\Users\HEAVENLY MAZA\Documents\cse210-hw week05\Mindfulness\obj\Debug\net8.0\refint\Mindfulness.dll
+C:\Users\HEAVENLY MAZA\Documents\cse210-hw week05\Mindfulness\obj\Debug\net8.0\Mindfulness.pdb
+C:\Users\HEAVENLY MAZA\Documents\cse210-hw week05\Mindfulness\obj\Debug\net8.0\Mindfulness.genruntimeconfig.cache
+C:\Users\HEAVENLY MAZA\Documents\cse210-hw week05\Mindfulness\obj\Debug\net8.0\ref\Mindfulness.dll
+C:\Users\HEAVENLY MAZA\Documents\cse210-hw week05\Mindfulness\obj\Debug\net8.0\Mindfuln.DF0D182E.Up2Date
